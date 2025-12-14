@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>To Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="loadNotes()">
+
+  <div class="container">
+    <h2>To Do List</h2>
+
+    <div class="todo-form">
+      <input type="text" id="title" placeholder="Judul tugas">
+      <textarea id="content" placeholder="Deskripsi tugas"></textarea>
+      <button onclick="createNote()">Tambah Tugas</button>
+    </div>
+
+    <div class="todo-list">
+      <table class="todo-table">
+        <thead>
+          <tr>
+            <th>No</th>
+            <th>Judul</th>
+            <th>Deskripsi</th>
+            <th>Tanggal</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody id="list"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
